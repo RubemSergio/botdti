@@ -6,10 +6,10 @@ mod support;
 
 use std::time::Duration;
 
-use bytes::{BufMut, Bytes, BytesMut};
 use botdti_connector::mux::{LinkMux, MuxConfig, STREAM_WINDOW};
 use botdti_connector::outgoing::{Outgoing, OutgoingRx};
 use botdti_connector::sites::parse_network_site;
+use bytes::{BufMut, Bytes, BytesMut};
 use tokio::net::TcpSocket;
 use tokio_tungstenite::tungstenite::Message;
 

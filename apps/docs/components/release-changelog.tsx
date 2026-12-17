@@ -1,9 +1,7 @@
 import type { Components } from 'react-markdown';
 import ReactMarkdown from 'react-markdown';
 
-const RELEASE_REPOSITORIES = [
-  'RubemSergio/botdti',
-] as const;
+const RELEASE_REPOSITORY = 'RubemSergio/botdti';
 const RELEASES_PER_PAGE = 100;
 const MAX_RELEASE_PAGES = 10;
 const LEGACY_DRAFT_NOTES =
@@ -98,12 +96,10 @@ async function fetchPublishedReleases(repository: string): Promise<GitHubRelease
 }
 
 async function publishedReleases(): Promise<GitHubRelease[]> {
-  const [canonical, legacy] = await Promise.all(
-    RELEASE_REPOSITORIES.map((repository) => fetchPublishedReleases(repository)),
-  );
+  const releases = await fetchPublishedReleases(RELEASE_REPOSITORY);
   const byTag = new Map<string, GitHubRelease>();
 
-  for (const release of [...canonical, ...legacy]) {
+  for (const release of releases) {
     const tag = release.tag_name.trim().toLowerCase();
     if (!byTag.has(tag)) byTag.set(tag, release);
   }

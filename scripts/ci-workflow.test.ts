@@ -32,9 +32,8 @@ function gateNeeds(selected: string[]) {
 }
 
 describe("CI concurrency", () => {
-  it("supersedes old PR checks but never cancels a running main or merge-queue run", () => {
-    expect(workflow.on.push.branches).toEqual(["main"]);
-    expect(workflow.on).toHaveProperty("merge_group");
+  it("runs when asked and on pull requests, and supersedes old PR checks", () => {
+    expect(Object.keys(workflow.on).sort()).toEqual(["pull_request", "workflow_dispatch"]);
     expect(workflow.concurrency["cancel-in-progress"]).toBe("${{ github.event_name == 'pull_request' }}");
   });
 
@@ -53,10 +52,6 @@ describe("CI concurrency", () => {
     const step = workflow.jobs.static.steps.find((candidate: { name?: string }) => candidate.name === "Validate the model manifest");
     expect(step.run).toContain("scripts/check-model-manifest.mjs");
     expect(workflow.on.pull_request).toBeDefined();
-  });
-
-  it("runs the full lane every night", () => {
-    expect(workflow.on.schedule).toEqual([{ cron: expect.stringMatching(/^\d+ \d+ \* \* \*$/) }]);
   });
 
   it("stops a closed PR's run by joining ci.yml's PR group", () => {
