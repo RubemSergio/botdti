@@ -11564,7 +11564,6 @@
   "devicesPage.network.line.ready": "เชื่อมต่อในชื่อ {name} คอมพิวเตอร์เครื่องอื่นของคุณบน Tailscale เชื่อมต่อที่นี่ได้",
   "devicesPage.network.line.notShared": "เชื่อมต่อในชื่อ {name} อนุญาตให้คอมพิวเตอร์เครื่องอื่นบน Tailscale เชื่อมต่อที่นี่",
   "devicesPage.add.phone": "โทรศัพท์",
-  "devicesPage.add.phoneLine": "สแกนโค้ดด้วยแอป {app}",
   "devicesPage.add.computer": "คอมพิวเตอร์",
   "devicesPage.add.computerLine": "แล็ปท็อป เดสก์ท็อป หรือ Mac mini ที่ติดตั้งแอป",
   "devicesPage.add.server": "เซิร์ฟเวอร์ของคุณเอง",

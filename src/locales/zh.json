@@ -11529,7 +11529,6 @@
   "devicesPage.network.line.ready": "已以 {name} 加入。你在 Tailscale 上的其他电脑可以连接到这里。",
   "devicesPage.network.line.notShared": "已以 {name} 加入。允许你在 Tailscale 上的其他电脑连接到这里。",
   "devicesPage.add.phone": "手机",
-  "devicesPage.add.phoneLine": "用 {app} 应用扫描二维码",
   "devicesPage.add.computer": "电脑",
   "devicesPage.add.computerLine": "装有此应用的笔记本、台式机或 Mac mini",
   "devicesPage.add.server": "你自己的服务器",

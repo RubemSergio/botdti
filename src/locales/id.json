@@ -12124,7 +12124,6 @@
   "devicesPage.network.line.ready": "Terhubung sebagai {name}. Komputer Anda lainnya di Tailscale dapat terhubung ke sini.",
   "devicesPage.network.line.notShared": "Terhubung sebagai {name}. Izinkan komputer Anda lainnya di Tailscale terhubung ke sini.",
   "devicesPage.add.phone": "Ponsel",
-  "devicesPage.add.phoneLine": "Pindai kode dengan aplikasi {app}",
   "devicesPage.add.computer": "Komputer",
   "devicesPage.add.computerLine": "Laptop, desktop, atau Mac mini dengan aplikasinya",
   "devicesPage.add.server": "Server Anda sendiri",

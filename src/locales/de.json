@@ -4053,7 +4053,6 @@
   "devicesPage.network.line.ready": "Verbunden als {name}. Deine anderen Computer in Tailscale können sich hier verbinden.",
   "devicesPage.network.line.notShared": "Verbunden als {name}. Erlaube deinen anderen Computern in Tailscale, sich hier zu verbinden.",
   "devicesPage.add.phone": "Telefon",
-  "devicesPage.add.phoneLine": "Scanne einen Code mit der {app}-App",
   "devicesPage.add.computer": "Computer",
   "devicesPage.add.computerLine": "Ein Laptop, Desktop oder Mac mini mit der App",
   "devicesPage.add.server": "Dein eigener Server",
@@ -5489,5 +5488,9 @@
   "point.recording.step.app": "Zu {what} gewechselt",
   "point.recording.step.point": "Auf {what} gezeigt",
   "point.recording.step.pointHere": "Hierhin gezeigt",
-  "native.point.stopRecording": "Stopp"
+  "native.point.stopRecording": "Stopp",
+  "server.reports.sent": "An das BotDTI-Team gesendet (Bericht {report}). Es erhält ihn per E-Mail.",
+  "server.reports.sentReply": "An das BotDTI-Team gesendet (Bericht {report}). Es erhält ihn per E-Mail und antwortet an {contact}.",
+  "server.reports.sentLater": "An das BotDTI-Team gesendet (Bericht {report}), nachdem ein früherer Versuch nicht durchging. Es erhält ihn per E-Mail.",
+  "server.reports.sentLaterReply": "An das BotDTI-Team gesendet (Bericht {report}), nachdem ein früherer Versuch nicht durchging. Es erhält ihn per E-Mail und antwortet an {contact}."
 }

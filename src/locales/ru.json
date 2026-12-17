@@ -7096,7 +7096,6 @@
   "devicesPage.network.line.ready": "Подключено как {name}. Другие ваши компьютеры в Tailscale могут подключаться сюда.",
   "devicesPage.network.line.notShared": "Подключено как {name}. Разрешите другим вашим компьютерам в Tailscale подключаться сюда.",
   "devicesPage.add.phone": "Телефон",
-  "devicesPage.add.phoneLine": "Отсканируйте код в приложении {app}",
   "devicesPage.add.computer": "Компьютер",
   "devicesPage.add.computerLine": "Ноутбук, настольный компьютер или Mac mini с приложением",
   "devicesPage.add.server": "Свой сервер",

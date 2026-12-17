@@ -5832,7 +5832,6 @@
   "devicesPage.network.line.ready": "Đã tham gia với tên {name}. Các máy tính khác của bạn trên Tailscale có thể kết nối tới đây.",
   "devicesPage.network.line.notShared": "Đã tham gia với tên {name}. Hãy cho phép các máy tính khác của bạn trên Tailscale kết nối tới đây.",
   "devicesPage.add.phone": "Điện thoại",
-  "devicesPage.add.phoneLine": "Quét mã bằng ứng dụng {app}",
   "devicesPage.add.computer": "Máy tính",
   "devicesPage.add.computerLine": "Laptop, máy để bàn hoặc Mac mini có cài ứng dụng",
   "devicesPage.add.server": "Máy chủ của riêng bạn",

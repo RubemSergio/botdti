@@ -11513,7 +11513,6 @@
   "devicesPage.network.line.ready": "Connesso come {name}. Gli altri tuoi computer su Tailscale possono connettersi qui.",
   "devicesPage.network.line.notShared": "Connesso come {name}. Consenti agli altri tuoi computer su Tailscale di connettersi qui.",
   "devicesPage.add.phone": "Telefono",
-  "devicesPage.add.phoneLine": "Scansiona un codice con l'app {app}",
   "devicesPage.add.computer": "Computer",
   "devicesPage.add.computerLine": "Un laptop, desktop o Mac mini con l'app",
   "devicesPage.add.server": "Il tuo server personale",

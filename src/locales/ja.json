@@ -11860,7 +11860,6 @@
   "devicesPage.network.line.ready": "{name} として接続中です。Tailscale 上の他のコンピューターからここに接続できます。",
   "devicesPage.network.line.notShared": "{name} として接続中です。Tailscale 上の他のコンピューターからここへの接続を許可してください。",
   "devicesPage.add.phone": "スマホ",
-  "devicesPage.add.phoneLine": "{app} アプリでコードをスキャン",
   "devicesPage.add.computer": "コンピューター",
   "devicesPage.add.computerLine": "アプリを入れたノート PC、デスクトップ、Mac mini",
   "devicesPage.add.server": "自分のサーバー",

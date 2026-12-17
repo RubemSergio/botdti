@@ -7602,7 +7602,6 @@
   "devicesPage.network.line.ready": "{name} 이름으로 연결됨. Tailscale에 있는 다른 컴퓨터가 여기에 연결할 수 있어요.",
   "devicesPage.network.line.notShared": "{name} 이름으로 연결됨. Tailscale에 있는 다른 컴퓨터가 여기에 연결하도록 허용하세요.",
   "devicesPage.add.phone": "휴대폰",
-  "devicesPage.add.phoneLine": "{app} 앱으로 코드 스캔",
   "devicesPage.add.computer": "컴퓨터",
   "devicesPage.add.computerLine": "앱이 설치된 노트북, 데스크톱 또는 Mac mini",
   "devicesPage.add.server": "내 서버",

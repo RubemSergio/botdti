@@ -5840,7 +5840,6 @@
   "devicesPage.network.line.ready": "{name} adıyla bağlı. Tailscale'deki diğer bilgisayarlarınız buraya bağlanabilir.",
   "devicesPage.network.line.notShared": "{name} adıyla bağlı. Tailscale'deki diğer bilgisayarlarınızın buraya bağlanmasına izin verin.",
   "devicesPage.add.phone": "Telefon",
-  "devicesPage.add.phoneLine": "{app} uygulamasıyla bir kod tarayın",
   "devicesPage.add.computer": "Bilgisayar",
   "devicesPage.add.computerLine": "Uygulamanın yüklü olduğu bir dizüstü, masaüstü veya Mac mini",
   "devicesPage.add.server": "Kendi sunucunuz",

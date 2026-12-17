@@ -12478,7 +12478,7 @@
   "devicesPage.network.line.ready": "On it as {name}. Your other computers on Tailscale can connect here.",
   "devicesPage.network.line.notShared": "On it as {name}. Let your other computers on Tailscale connect here.",
   "devicesPage.add.phone": "Phone",
-  "devicesPage.add.phoneLine": "Scan a code with the {app} app",
+  "devicesPage.add.phoneLine": "Scan the code with your phone’s camera",
   "devicesPage.add.computer": "Computer",
   "devicesPage.add.computerLine": "A laptop, desktop or Mac mini with the app",
   "devicesPage.add.server": "Your own server",

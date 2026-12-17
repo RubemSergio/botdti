@@ -9,11 +9,10 @@ import en from "./en.json";
 import { locales } from "./index";
 
 const RETIRED: ReadonlyArray<readonly [string, RegExp, string]> = [
-  ["BOTDTI Cloud", /BOTDTI Cloud/i, "BotDTI Cloud"],
-  ["BotDTI Cloud", /BotDTI Cloud/i, "BotDTI Cloud"],
+  ["OMB Cloud", /\bOMB Cloud/i, "BotDTI Cloud"],
   ["BotDTI Pro", /BotDTI Pro\b/, "BotDTI Cloud"],
   // \b before "_" fails, so environment names such as BOTDTI_PUBLIC_IPV4 pass.
-  ["BOTDTI", /\bOMB\b/, "BotDTI"],
+  ["OMB", /\bOMB\b/, "BotDTI"],
   ["Cloud box", /Cloud box/i, "cloud desktop"],
   ["Hosted desktop", /Hosted desktop/i, "cloud desktop"],
   ["Cloud VM", /Cloud VM/i, "cloud desktop"],
@@ -60,8 +59,6 @@ const ALLOWED: ReadonlyArray<{ file: string; snippet?: string; why: string }> = 
   { file: "server/boat-create-idempotency.ts", snippet: "unnamed Boat", why: "own-key repair: boat.dev's own name for a machine" },
   { file: "server/boat-call.ts", snippet: "Sign in to Boat again", why: "Sign in with Boat: the person's own Boat account, named as the key is" },
   { file: "server/boat-sign-in.ts", why: "Sign in with Boat: the person's own Boat account, named as the key is" },
-  { file: "server/workspace-backup.ts", snippet: "BOTDTI-WORKSPACE-1", why: "a backup file's format marker" },
-  { file: "electron/company-backups.mjs", snippet: "BOTDTI-WORKSPACE-1", why: "a backup file's format marker" },
 ];
 
 function* sources(dir: string): Generator<string> {
@@ -114,7 +111,7 @@ describe("one name per thing", () => {
   });
 
   const productNames = RETIRED.filter(([, , use]) => use === "BotDTI Cloud");
-  it("translations never show BOTDTI, T3 or an old name for BotDTI Cloud, keep its name as it is, and say Boat only where the English does", () => {
+  it("translations never show OMB, T3 or an old name for BotDTI Cloud, keep its name as it is, and say Boat only where the English does", () => {
     const offending = Object.entries(locales).filter(([code]) => code !== "en").flatMap(([code, pack]) =>
       Object.entries(pack)
         .filter(([key]) => !PENDING_KEY_PREFIXES.some((prefix) => key.startsWith(prefix)))
@@ -139,7 +136,7 @@ describe("one name per thing", () => {
   });
 
   it("the public docs name BotDTI Cloud and the Cloud as the app does", () => {
-    const names = new Set(["BOTDTI Cloud", "BotDTI Cloud", "BotDTI Pro", "Connect to my Cloud", "your Cloud", "my Cloud"]);
+    const names = new Set(["OMB Cloud", "BotDTI Pro", "Connect to my Cloud", "your Cloud", "my Cloud"]);
     const cloudNames = RETIRED.filter(([word]) => names.has(word));
     const pages = (dir: string): string[] => readdirSync(dir).flatMap((name) => {
       const path = join(dir, name);
@@ -186,8 +183,8 @@ describe("one name per thing", () => {
 
   it("the check catches each retired word, and lets own-key Boat and env names through", () => {
     for (const bad of [
-      "Sign in to BOTDTI Cloud", "Sign in to BotDTI Cloud", "Get BotDTI Pro", "BotDTI Pro plans",
-      "restart BOTDTI", "Cloud box", "Hosted desktop", "Run it in its cloud VM", "Boat cloud runner",
+      "Sign in to OMB Cloud", "Get BotDTI Pro", "BotDTI Pro plans",
+      "restart OMB", "Cloud box", "Hosted desktop", "Run it in its cloud VM", "Boat cloud runner",
       "Open your Cloud dashboard", "Connect to my Cloud", "Your Cloud is ready", "Let my Cloud use this Mac",
       "Local (this computer)", "Choose Cloud to wake", "Auto, Cloud or Browser", "including one from T3",
       "Auto uses this Boat", "New Boat computer",

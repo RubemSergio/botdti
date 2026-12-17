@@ -7038,7 +7038,6 @@
   "devicesPage.network.line.ready": "Połączono jako {name}. Twoje inne komputery w Tailscale mogą się tu połączyć.",
   "devicesPage.network.line.notShared": "Połączono jako {name}. Pozwól swoim innym komputerom w Tailscale łączyć się tutaj.",
   "devicesPage.add.phone": "Telefon",
-  "devicesPage.add.phoneLine": "Zeskanuj kod w aplikacji {app}",
   "devicesPage.add.computer": "Komputer",
   "devicesPage.add.computerLine": "Laptop, komputer stacjonarny lub Mac mini z aplikacją",
   "devicesPage.add.server": "Własny serwer",

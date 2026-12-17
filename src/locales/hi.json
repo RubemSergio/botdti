@@ -3553,7 +3553,6 @@
   "devicesPage.network.line.ready": "{name} नाम से जुड़ा है। Tailscale पर आपके दूसरे कंप्यूटर यहाँ कनेक्ट हो सकते हैं।",
   "devicesPage.network.line.notShared": "{name} नाम से जुड़ा है। Tailscale पर अपने दूसरे कंप्यूटरों को यहाँ कनेक्ट होने दें।",
   "devicesPage.add.phone": "फ़ोन",
-  "devicesPage.add.phoneLine": "{app} ऐप से एक कोड स्कैन करें",
   "devicesPage.add.computer": "कंप्यूटर",
   "devicesPage.add.computerLine": "ऐप वाला लैपटॉप, डेस्कटॉप या Mac mini",
   "devicesPage.add.server": "आपका अपना सर्वर",

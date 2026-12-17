@@ -10285,7 +10285,6 @@
   "devicesPage.network.line.ready": "已以 {name} 加入。你在 Tailscale 上的其他電腦可以連線到這裡。",
   "devicesPage.network.line.notShared": "已以 {name} 加入。允許你在 Tailscale 上的其他電腦連線到這裡。",
   "devicesPage.add.phone": "手機",
-  "devicesPage.add.phoneLine": "用 {app} 應用程式掃描 QR 碼",
   "devicesPage.add.computer": "電腦",
   "devicesPage.add.computerLine": "裝有此應用程式的筆電、桌機或 Mac mini",
   "devicesPage.add.server": "你自己的伺服器",

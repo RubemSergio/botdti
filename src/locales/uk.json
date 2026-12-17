@@ -3980,7 +3980,6 @@
   "devicesPage.network.line.ready": "Під'єднано як {name}. Інші ваші комп’ютери в Tailscale можуть під'єднуватися сюди.",
   "devicesPage.network.line.notShared": "Під'єднано як {name}. Дозвольте іншим вашим комп’ютерам у Tailscale під'єднуватися сюди.",
   "devicesPage.add.phone": "Телефон",
-  "devicesPage.add.phoneLine": "Відскануйте код у застосунку {app}",
   "devicesPage.add.computer": "Комп’ютер",
   "devicesPage.add.computerLine": "Ноутбук, настільний комп’ютер або Mac mini із застосунком",
   "devicesPage.add.server": "Власний сервер",
