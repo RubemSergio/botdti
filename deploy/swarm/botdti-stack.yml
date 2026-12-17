@@ -1,0 +1,50 @@
+# BotDTI server as a Docker Swarm stack behind Traefik (deploy it from Portainer: Stacks → Add stack).
+# Fill in the hostname, the Traefik network, certificate resolver and node name of your own cluster.
+version: "3.8"
+
+services:
+  botdti:
+    image: ghcr.io/rubemsergio/botdti:latest
+    networks:
+      - network_public
+    volumes:
+      - botdti_data:/data
+    environment:
+      # Traefik reaches the task over the overlay network, a private address the LAN listener accepts. Every request
+      # through it is a remote one and needs a paired session.
+      BOTDTI_LAN: "1"
+      BOTDTI_PORT: "8799"
+      BOTDTI_PUBLIC_URL: https://app.botdti.techsofi.com.br
+      BOTDTI_SERVER_NAME: BotDTI
+      BOTDTI_CLI_PREFIX: botdti
+    deploy:
+      replicas: 1
+      placement:
+        constraints:
+          - node.hostname == managerhostinger
+      # One server per data volume: the old task stops before the new one starts.
+      update_config:
+        order: stop-first
+      restart_policy:
+        condition: any
+        delay: 5s
+      resources:
+        limits:
+          memory: 6G
+      labels:
+        - traefik.enable=true
+        - traefik.http.routers.botdti.rule=Host(`app.botdti.techsofi.com.br`)
+        - traefik.http.routers.botdti.entrypoints=websecure
+        - traefik.http.routers.botdti.tls=true
+        - traefik.http.routers.botdti.tls.certresolver=letsencryptresolver
+        - traefik.http.routers.botdti.service=botdti
+        - traefik.http.services.botdti.loadbalancer.server.port=8799
+        - traefik.http.services.botdti.loadbalancer.passHostHeader=true
+
+volumes:
+  botdti_data:
+
+networks:
+  network_public:
+    external: true
+    name: network_public
