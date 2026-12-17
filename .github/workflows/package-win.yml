@@ -46,7 +46,11 @@ jobs:
       - name: clean build outputs
         shell: bash
         run: rm -rf dist dist-server release
-      - run: pnpm package:win
+      - name: Package for Windows
+        # The renderer build needs more than the default heap of about 2 GB.
+        env:
+          NODE_OPTIONS: --max-old-space-size=6144
+        run: pnpm package:win
       - name: Verify the bundled browser with an empty home
         run: node scripts/smoke-browser-bundle.mjs --resources "${{ github.workspace }}/release/win-unpacked/resources"
       - name: Verify the packaged server discovers its browser
